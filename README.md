@@ -1,8 +1,8 @@
-\<h1 align="center">Hi, I'm Aaron Thomas 👋\</h1>
+<h1 align="center">Hi, I'm Aaron Thomas 👋</h1>
 
-\<h3 align="center">Computer Science & Engineering Student | Aspiring Software Developer\</h3>
+<h3 align="center">Computer Science & Engineering Student | Aspiring Software Developer</h3>
 
-\<p align="center">   Building projects, exploring new technologies, and continuously improving my software development skills. \</p>
+<p align="center">   Building projects, exploring new technologies, and continuously improving my software development skills. </p>
 
 ---
 
@@ -59,6 +59,6 @@ Git | GitHub | Docker | VS Code | Linux
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning, building, and improving — one project at a time.\</i>
-\</p>
+<p align="center">
+&#x20; <i>Learning, building, and improving — one project at a time.</i>
+</p>
