@@ -68,7 +68,7 @@ A full-stack personal finance management application designed to help users trac
 
 **Technologies:** PHP, MySQL, HTML, CSS, JavaScript, JWT, Composer.
 
-🔗 [GitHub Repository](https://github.com/aaronth1756-max/finance-tracker) | [Live Application](https://finance-tracker-production-a2ff.up.railway.app)
+🔗 [GitHub Repository](https://github.com/aaronth1756-max/finance-tracker) | [Live Application](finance-tracker.ethiodeploy.app)
 
 ---
 
