@@ -56,42 +56,66 @@
 
 ## 🚀 Featured Projects
 
-### 1. AI-Driven Smart Donation Management System
+### 1. 💰 Personal Finance Tracker
 
-Collaborative internship project focused on intelligent donation management and resource allocation.
+A full-stack personal finance management application designed to help users track income, expenses, and budgets.
 
-- Worked with the team on an AI-powered platform connecting donors and NGOs.
-- Contributed to YOLOv8 model training using the utensils dataset.
-- Worked on login and admin-login interfaces.
+- Implemented user registration and secure login using JWT authentication.
+- Developed income and expense management functionality.
+- Integrated MySQL for persistent data storage.
+- Implemented budget management and financial reporting features.
+- Deployed the application using Railway.
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript, JWT, Composer.
+
+🔗 [GitHub Repository](https://github.com/aaronth1756-max/finance-tracker) | [Live Application](https://finance-tracker-production-a2ff.up.railway.app)
+
+---
+
+### 2. 🤖 AI-Driven Smart Donation Management System
+
+Collaborative internship project focused on AI-powered donation management and intelligent resource allocation.
+
+- Collaborated with a team to develop a donation management platform connecting donors and NGOs.
+- Contributed to YOLOv8 model training using a utensils dataset.
+- Worked on frontend login and admin-login interfaces.
 - Contributed to Python-based Twilio notification integration.
 
-**Project Technologies:** Python, YOLOv8, FastAPI, React, PostgreSQL, Docker, Twilio.
+**Technologies:** Python, YOLOv8, FastAPI, React, PostgreSQL, Docker, Twilio.
 
+🔗 [Team Repository](https://github.com/Springboard-Internship-2026/AI-Driven-Smart-Donation-Management-System-for-Intelligent-Resou-Allocation-and-Commu-Supp-AUG-2026/tree/aaron)
 
+*Note: The collaborative project repository is private.*
 
-### 2. Student Study Planner
+---
 
-A web application designed to help students organize their daily tasks and study schedules.
+### 3. 📝 Blog Platform
 
-- Implemented task management, authentication, and search functionality.
-- Added dark mode and persistent data storage.
-- Deployed the application using Netlify.
+A PHP and MySQL-based blogging platform supporting user authentication and blog post management.
 
-**Technologies:** HTML, CSS, JavaScript, LocalStorage.
+- Implemented user registration and login with session-based authentication.
+- Developed CRUD operations for blog posts.
+- Implemented role-based access control and admin privileges.
+- Added search functionality and pagination.
+- Applied security measures including password hashing, prepared statements, input validation, and XSS protection.
 
-[GitHub Repository](https://github.com/aaronth1756-max/Student-Planner) | [Live Application](https://aarons-student-planner.netlify.app/)
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
-### 3. Brick Breaker Game
+🔗 [GitHub Repository](https://github.com/aaronth1756-max/Blog_App)
 
-An interactive Python game featuring physics-based gameplay and multiple power-ups.
+---
+
+### 4. 🧱 Brick Breaker Game
+
+An interactive Python game featuring physics-based gameplay and power-ups.
 
 - Implemented collision detection and dynamic ball movement.
 - Developed multi-ball gameplay and power-up systems.
-- Added particle effects, sound feedback, and level progression.
+- Added particle effects and sound feedback.
 
 **Technologies:** Python, Tkinter.
 
-[GitHub Repository](https://github.com/aaronth1756-max/Brick-Breaker-Game)
+🔗 [GitHub Repository](https://github.com/aaronth1756-max/Brick-Breaker-Game)
 
 ---
 
