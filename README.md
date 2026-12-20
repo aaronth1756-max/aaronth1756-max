@@ -64,11 +64,11 @@ A full-stack personal finance management application designed to help users trac
 - Developed income and expense management functionality.
 - Integrated MySQL for persistent data storage.
 - Implemented budget management and financial reporting features.
-- Deployed the application using Railway.
+- Deployed the application using EthioDeploy.
 
 **Technologies:** PHP, MySQL, HTML, CSS, JavaScript, JWT, Composer.
 
-🔗 [GitHub Repository](https://github.com/aaronth1756-max/finance-tracker) | [Live Application](finance-tracker.ethiodeploy.app)
+🔗 [GitHub Repository](https://github.com/aaronth1756-max/finance-tracker) | [Live Application](https://finance-tracker.ethiodeploy.app/)
 
 ---
 
