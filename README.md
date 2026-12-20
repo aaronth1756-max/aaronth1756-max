@@ -83,7 +83,7 @@ Collaborative internship project focused on AI-powered donation management and i
 
 **Technologies:** Python, YOLOv8, FastAPI, React, PostgreSQL, Docker, Twilio.
 
-🔗 [Team Repository]([https://github.com/Springboard-Internship-2026/AI-Driven-Smart-Donation-Management-System-for-Intelligent-Resou-Allocation-and-Commu-Supp-AUG-2026/tree/aaron](https://github.com/Springboard-Internship-2026/AI-Driven-Smart-Donation-Management-System-for-Intelligent-Resou-Allocation-and-Commu-Supp-AUG-2026))
+🔗 [Team Repository](https://github.com/Springboard-Internship-2026/AI-Driven-Smart-Donation-Management-System-for-Intelligent-Resou-Allocation-and-Commu-Supp-AUG-2026/tree/aaron](https://github.com/Springboard-Internship-2026/AI-Driven-Smart-Donation-Management-System-for-Intelligent-Resou-Allocation-and-Commu-Supp-AUG-2026)
 
 *Note: The collaborative project repository is private.*
 
