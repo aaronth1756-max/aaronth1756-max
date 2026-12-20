@@ -1,64 +1,108 @@
-<h1 align="center">Hi, I'm Aaron Thomas 👋</h1>
+<h1 align="center">Hi 👋, I'm Aaron Thomas</h1>
 
-<h3 align="center">Computer Science & Engineering Student | Aspiring Software Developer</h3>
+<h3 align="center">Computer Science & Engineering Student | Software Developer</h3>
 
-<p align="center">   Building projects, exploring new technologies, and continuously improving my software development skills. </p>
+<p align="center">   Interested in building software applications, exploring new technologies, and solving real-world problems through code. </p>
+
+<p align="center">   <a href="[https://github.com/aaronth1756-max](https://github.com/aaronth1756-max)">     <img src="[https://img.shields.io/badge/GitHub-aaronth1756--max-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-aaronth1756--max-181717?style=for-the-badge\&logo=github)" />   </a>   <a href="[https://www.linkedin.com/in/aaron-thomas-45030a32b/](https://www.linkedin.com/in/aaron-thomas-45030a32b/)">     <img src="[https://img.shields.io/badge/LinkedIn-Aaron%20Thomas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Aaron%20Thomas-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   </a> </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 Computer Science & Engineering student at Cochin University of Science and Technology (CUSAT).
+- 🎓 Pursuing B.Tech in Computer Science and Engineering at CUSAT.
 - 💻 Interested in Full-Stack Development, Backend Engineering, and Artificial Intelligence.
-- 🚀 Experienced in developing web applications and Python-based projects.
-- 🤝 Collaborated on an AI-Driven Smart Donation Management System as part of an Infosys project.
-- 🌱 Continuously learning Data Structures, Algorithms, and Software Engineering.
+- 🚀 Enjoy building web applications and Python-based software projects.
+- 🤝 Participated in a collaborative Infosys project focused on AI-driven smart donation management.
+- 🌱 Continuously improving my skills in Data Structures, Algorithms, and Software Engineering.
 
-### 🛠️ Technologies & Tools
+---
+
+## 🛠️ Technical Skills
 
 **Programming Languages**
 
-Python | Java | C | C++ | JavaScript | SQL
+
+
+
+
+
+
 
 **Frontend Development**
 
-HTML | CSS | React.js | Vite
+
+
+
+
 
 **Backend & Databases**
 
-FastAPI | PHP | MySQL | PostgreSQL | Firebase
+
+
+
+
+
 
 **Tools & Platforms**
 
-Git | GitHub | Docker | VS Code | Linux
 
-### 🚀 Featured Projects
 
-**AI-Driven Smart Donation Management System**
 
-- Collaborative AI-powered platform connecting donors with NGOs.
-- Integrates YOLOv8 object detection and intelligent resource matching.
-- Technologies: React, FastAPI, Python, PostgreSQL, Docker.
 
-**Student Study Planner**
 
-- A web application for managing daily tasks, deadlines, and study schedules.
-- Features authentication, task management, search, and dark mode.
-- Technologies: HTML, CSS, JavaScript, LocalStorage.
 
-**Brick Breaker Game**
+---
 
-- Interactive Python game featuring collision physics, multiple balls, and power-ups.
-- Technologies: Python, Tkinter.
+## 🚀 Featured Projects
 
-### 📫 Connect With Me
+### 1. AI-Driven Smart Donation Management System
+
+Collaborative internship project focused on intelligent donation management and resource allocation.
+
+- Worked with the team on an AI-powered platform connecting donors and NGOs.
+- Contributed to YOLOv8 model training using the utensils dataset.
+- Worked on login and admin-login interfaces.
+- Contributed to Python-based Twilio notification integration.
+
+**Project Technologies:** Python, YOLOv8, FastAPI, React, PostgreSQL, Docker, Twilio.
+
+*Note: The team's source repository is currently private.*
+
+### 2. Student Study Planner
+
+A web application designed to help students organize their daily tasks and study schedules.
+
+- Implemented task management, authentication, and search functionality.
+- Added dark mode and persistent data storage.
+- Deployed the application using Netlify.
+
+**Technologies:** HTML, CSS, JavaScript, LocalStorage.
+
+[GitHub Repository](https://github.com/aaronth1756-max/Student-Planner) | [Live Application](https://aarons-student-planner.netlify.app/)
+
+### 3. Brick Breaker Game
+
+An interactive Python game featuring physics-based gameplay and multiple power-ups.
+
+- Implemented collision detection and dynamic ball movement.
+- Developed multi-ball gameplay and power-up systems.
+- Added particle effects, sound feedback, and level progression.
+
+**Technologies:** Python, Tkinter.
+
+[GitHub Repository](https://github.com/aaronth1756-max/Brick-Breaker-Game)
+
+---
+
+## 📫 Let's Connect
 
 - LinkedIn: [Aaron Thomas](https://www.linkedin.com/in/aaron-thomas-45030a32b/)
-- GitHub: [@aaronth1756-max](https://github.com/aaronth1756-max)
+- GitHub: [aaronth1756-max](https://github.com/aaronth1756-max)
 - Email: [aaronth1756@gmail.com](mailto\:aaronth1756@gmail.com)
 
 ---
 
 <p align="center">
-&#x20; <i>Learning, building, and improving — one project at a time.</i>
+&#x20; <i>Always learning. Always building. Always improving. 🚀</i>
 </p>
