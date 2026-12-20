@@ -67,7 +67,7 @@ Collaborative internship project focused on intelligent donation management and 
 
 **Project Technologies:** Python, YOLOv8, FastAPI, React, PostgreSQL, Docker, Twilio.
 
-*Note: The team's source repository is currently private.*
+
 
 ### 2. Student Study Planner
 
